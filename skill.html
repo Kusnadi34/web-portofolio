@@ -7,6 +7,12 @@
     <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css">
     <link rel="stylesheet" href="css/style.css">
     <style>
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
         .skill-tags {
             display: flex;
             flex-wrap: wrap;
@@ -40,6 +46,13 @@
             background: rgba(79, 172, 254, 0.07);
             box-shadow: 0 15px 40px rgba(0,0,0,0.2);
             border-color: rgba(79, 172, 254, 0.2);
+        }
+        .react-card {
+            border-color: rgba(97, 218, 251, 0.35) !important;
+            background: rgba(97, 218, 251, 0.06) !important;
+        }
+        .react-card .skill-icon i {
+            color: #61dafb;
         }
         @media (max-width: 884px) {
             .skills-grid {
@@ -111,7 +124,6 @@
                             <div class="skill-info"><h3>Event Handling &amp; Web Storage</h3><span></span></div>
                             <div class="progress-bar"><div class="progress" style="width:88%"></div></div>
                         </div>
-                        <!-- Tambahan skill dari Weather Dashboard -->
                         <div class="skill-item">
                             <div class="skill-info"><h3>Fetch API &amp; Async/Await</h3><span></span></div>
                             <div class="progress-bar"><div class="progress" style="width:90%"></div></div>
@@ -132,13 +144,58 @@
                         <span class="skill-tag">Async/Await</span>
                         <span class="skill-tag">Promise</span>
                         <span class="skill-tag">ES Modules</span>
-                        <!-- Tambahan tag -->
                         <span class="skill-tag">Fetch API</span>
                         <span class="skill-tag">JSON Parsing</span>
                     </div>
                 </div>
 
-                <!-- ===== 2. FRONTEND TOOLS & STYLING ===== -->
+                <!-- ===== 2. REACT & MODERN FRAMEWORK ===== -->
+                <div class="skill-category react-card" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="150">
+                    <div class="skill-icon"><i class="fa-brands fa-react"></i></div>
+                    <h2>React Framework</h2>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <div class="skill-info"><h3>React.js (JSX &amp; Functional Components)</h3><span></span></div>
+                            <div class="progress-bar"><div class="progress" style="width:90%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info"><h3>React Hooks (useState, useEffect, useContext)</h3><span></span></div>
+                            <div class="progress-bar"><div class="progress" style="width:88%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info"><h3>React Router v6 (SPA Routing)</h3><span></span></div>
+                            <div class="progress-bar"><div class="progress" style="width:86%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info"><h3>State Management (Context API &amp; Redux Toolkit)</h3><span></span></div>
+                            <div class="progress-bar"><div class="progress" style="width:84%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info"><h3>REST API Integration (Axios / Fetch)</h3><span></span></div>
+                            <div class="progress-bar"><div class="progress" style="width:88%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info"><h3>Build Tooling (Vite / CRA &amp; Deployment)</h3><span></span></div>
+                            <div class="progress-bar"><div class="progress" style="width:85%"></div></div>
+                        </div>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">React.js</span>
+                        <span class="skill-tag">JSX</span>
+                        <span class="skill-tag">Functional Components</span>
+                        <span class="skill-tag">React Hooks</span>
+                        <span class="skill-tag">Custom Hooks</span>
+                        <span class="skill-tag">React Router v6</span>
+                        <span class="skill-tag">Context API</span>
+                        <span class="skill-tag">Redux Toolkit</span>
+                        <span class="skill-tag">Vite</span>
+                        <span class="skill-tag">Props &amp; State</span>
+                        <span class="skill-tag">SPA</span>
+                        <span class="skill-tag">Lazy Loading / Suspense</span>
+                    </div>
+                </div>
+
+                <!-- ===== 3. FRONTEND TOOLS & STYLING ===== -->
                 <div class="skill-category" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="200">
                     <div class="skill-icon"><i class="fas fa-paint-brush"></i></div>
                     <h2>Frontend Tools &amp; Styling</h2>
@@ -156,14 +213,13 @@
                             <div class="progress-bar"><div class="progress" style="width:85%"></div></div>
                         </div>
                         <div class="skill-item">
-                            <div class="skill-info"><h3>Bootstrap 5 + Icons</h3><span></span></div>
+                            <div class="skill-info"><h3>Bootstrap 5 / Tailwind CSS &amp; Icons</h3><span></span></div>
                             <div class="progress-bar"><div class="progress" style="width:88%"></div></div>
                         </div>
                         <div class="skill-item">
-                            <div class="skill-info"><h3>Webpack 5 &amp; Babel</h3><span></span></div>
+                            <div class="skill-info"><h3>Webpack 5, Vite &amp; Babel</h3><span></span></div>
                             <div class="progress-bar"><div class="progress" style="width:85%"></div></div>
                         </div>
-                        <!-- Tambahan skill styling dari Weather Dashboard -->
                         <div class="skill-item">
                             <div class="skill-info"><h3>CSS3 Glassmorphism (backdrop-filter)</h3><span></span></div>
                             <div class="progress-bar"><div class="progress" style="width:85%"></div></div>
@@ -173,19 +229,19 @@
                         <span class="skill-tag">Custom Elements</span>
                         <span class="skill-tag">Shadow DOM</span>
                         <span class="skill-tag">Webpack 5</span>
+                        <span class="skill-tag">Vite</span>
                         <span class="skill-tag">NPM</span>
                         <span class="skill-tag">Babel</span>
                         <span class="skill-tag">Sass 7-1 Pattern</span>
                         <span class="skill-tag">Bootstrap Icons</span>
                         <span class="skill-tag">Responsive Design</span>
                         <span class="skill-tag">ESLint (Airbnb)</span>
-                        <!-- Tambahan tag -->
                         <span class="skill-tag">Glassmorphism</span>
                         <span class="skill-tag">CSS Custom Properties</span>
                     </div>
                 </div>
 
-                <!-- ===== 3. BACKEND & API ===== -->
+                <!-- ===== 4. BACKEND & API ===== -->
                 <div class="skill-category" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="300">
                     <div class="skill-icon"><i class="fas fa-server"></i></div>
                     <h2>Backend &amp; API</h2>
@@ -223,7 +279,7 @@
                     </div>
                 </div>
 
-                <!-- ===== 4. CLOUD & DEPLOYMENT ===== -->
+                <!-- ===== 5. CLOUD & DEPLOYMENT ===== -->
                 <div class="skill-category" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="400">
                     <div class="skill-icon"><i class="fas fa-cloud"></i></div>
                     <h2>Cloud &amp; Deployment</h2>
@@ -237,7 +293,7 @@
                             <div class="progress-bar"><div class="progress" style="width:72%"></div></div>
                         </div>
                         <div class="skill-item">
-                            <div class="skill-info"><h3>Firebase Hosting &amp; GitHub Pages</h3><span></span></div>
+                            <div class="skill-info"><h3>Firebase Hosting, Vercel &amp; GitHub Pages</h3><span></span></div>
                             <div class="progress-bar"><div class="progress" style="width:90%"></div></div>
                         </div>
                         <div class="skill-item">
@@ -250,13 +306,15 @@
                         <span class="skill-tag">DynamoDB</span>
                         <span class="skill-tag">CloudWatch</span>
                         <span class="skill-tag">Firebase Hosting</span>
+                        <span class="skill-tag">Vercel</span>
+                        <span class="skill-tag">Netlify</span>
                         <span class="skill-tag">GitHub Actions</span>
                         <span class="skill-tag">Automated Deploy</span>
                         <span class="skill-tag">Preview URL</span>
                     </div>
                 </div>
 
-                <!-- ===== 5. AI & MACHINE LEARNING ===== -->
+                <!-- ===== 6. AI & MACHINE LEARNING ===== -->
                 <div class="skill-category" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="500">
                     <div class="skill-icon"><i class="fas fa-brain"></i></div>
                     <h2>AI &amp; Machine Learning</h2>
@@ -290,7 +348,7 @@
                     </div>
                 </div>
 
-                <!-- ===== 6. ADVANCED WEB & PWA ===== -->
+                <!-- ===== 7. ADVANCED WEB & PWA ===== -->
                 <div class="skill-category" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="600">
                     <div class="skill-icon"><i class="fas fa-mobile-alt"></i></div>
                     <h2>Advanced Web &amp; PWA</h2>
@@ -311,7 +369,6 @@
                             <div class="skill-info"><h3>Media Capture &amp; Geolocation API</h3><span></span></div>
                             <div class="progress-bar"><div class="progress" style="width:78%"></div></div>
                         </div>
-                        <!-- Tambahan skill PWA dari Weather Dashboard -->
                         <div class="skill-item">
                             <div class="skill-info"><h3>PWA Offline Caching (sw.js)</h3><span></span></div>
                             <div class="progress-bar"><div class="progress" style="width:85%"></div></div>
@@ -328,7 +385,6 @@
                         <span class="skill-tag">Page Visibility API</span>
                         <span class="skill-tag">@lit/localize</span>
                         <span class="skill-tag">Firebase (PaaS)</span>
-                        <!-- Tambahan tag -->
                         <span class="skill-tag">Open-Meteo API</span>
                         <span class="skill-tag">PWA Offline Caching</span>
                     </div>
@@ -340,7 +396,7 @@
             <div style="text-align:center;margin-top:3rem;padding-top:2rem;border-top:1px solid rgba(79,172,254,0.1);">
                 <p style="color:var(--text-secondary);font-size:0.9rem;">
                     <i class="fas fa-certificate" style="color:var(--accent-cyan);margin-right:8px;"></i>
-                    10 Certifications · 530+ Training Hours · AWS-Validated
+                    10 Certifications · 530+ Training Hours · AWS-Validated · React &amp; Web Components
                 </p>
             </div>
         </div>
@@ -356,5 +412,6 @@
             document.querySelector(".dropdown").style.transform = "translateY(-500px)";
         }
     </script>
+    <script src="./js/script.js"></script>
 </body>
 </html>
